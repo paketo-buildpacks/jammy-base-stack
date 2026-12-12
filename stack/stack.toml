@@ -67,6 +67,7 @@ platforms = ["linux/amd64", "linux/arm64"]
 
     packages = """\
     ca-certificates \
+    libatomic1 \
     libexpat1 \
     libssl3 \
     libyaml-0-2 \
